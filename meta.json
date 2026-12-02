@@ -1,0 +1,368 @@
+{
+ "id": "w244",
+ "repo": "seiyomonkanteibyohi",
+ "repository": "https://github.com/boku-kai/seiyomonkanteibyohi",
+ "title": "正陽門関帝廟碑",
+ "writer": "董其昌",
+ "script": "楷書・行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/852808",
+   "title": "正陽門廟碑",
+   "year": 1879,
+   "source": "https://dl.ndl.go.jp/pid/852808",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852808/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852808/images/001.jpg",
+     "thumb": "ndl/852808/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000001",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      477,
+      174,
+      2622,
+      3021
+     ]
+    },
+    {
+     "file": "ndl/852808/images/002.jpg",
+     "thumb": "ndl/852808/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000002",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      462,
+      159,
+      2629,
+      3025
+     ]
+    },
+    {
+     "file": "ndl/852808/images/003.jpg",
+     "thumb": "ndl/852808/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000003",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      477,
+      174,
+      2640,
+      3021
+     ]
+    },
+    {
+     "file": "ndl/852808/images/004.jpg",
+     "thumb": "ndl/852808/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000004",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      473,
+      163,
+      2618,
+      3021
+     ]
+    },
+    {
+     "file": "ndl/852808/images/005.jpg",
+     "thumb": "ndl/852808/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000005",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      473,
+      174,
+      2633,
+      3021
+     ]
+    },
+    {
+     "file": "ndl/852808/images/006.jpg",
+     "thumb": "ndl/852808/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000006",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      473,
+      174,
+      2629,
+      3010
+     ]
+    },
+    {
+     "file": "ndl/852808/images/007.jpg",
+     "thumb": "ndl/852808/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000007",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      484,
+      178,
+      2614,
+      3014
+     ]
+    },
+    {
+     "file": "ndl/852808/images/008.jpg",
+     "thumb": "ndl/852808/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000008",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      470,
+      159,
+      2614,
+      3010
+     ]
+    },
+    {
+     "file": "ndl/852808/images/009.jpg",
+     "thumb": "ndl/852808/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000009",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      507,
+      192,
+      2637,
+      2999
+     ]
+    },
+    {
+     "file": "ndl/852808/images/010.jpg",
+     "thumb": "ndl/852808/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000010",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      499,
+      178,
+      2614,
+      3003
+     ]
+    },
+    {
+     "file": "ndl/852808/images/011.jpg",
+     "thumb": "ndl/852808/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000011",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      499,
+      178,
+      2626,
+      2995
+     ]
+    },
+    {
+     "file": "ndl/852808/images/012.jpg",
+     "thumb": "ndl/852808/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000012",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      499,
+      181,
+      2629,
+      2999
+     ]
+    },
+    {
+     "file": "ndl/852808/images/013.jpg",
+     "thumb": "ndl/852808/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000013",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      492,
+      159,
+      2614,
+      2992
+     ]
+    },
+    {
+     "file": "ndl/852808/images/014.jpg",
+     "thumb": "ndl/852808/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000014",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      503,
+      181,
+      2626,
+      3006
+     ]
+    },
+    {
+     "file": "ndl/852808/images/015.jpg",
+     "thumb": "ndl/852808/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000015",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      514,
+      178,
+      2637,
+      3006
+     ]
+    },
+    {
+     "file": "ndl/852808/images/016.jpg",
+     "thumb": "ndl/852808/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000016",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      518,
+      155,
+      2614,
+      3006
+     ]
+    },
+    {
+     "file": "ndl/852808/images/017.jpg",
+     "thumb": "ndl/852808/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000017",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      536,
+      174,
+      2626,
+      2973
+     ]
+    },
+    {
+     "file": "ndl/852808/images/018.jpg",
+     "thumb": "ndl/852808/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000018",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      484,
+      155,
+      2633,
+      3014
+     ]
+    },
+    {
+     "file": "ndl/852808/images/019.jpg",
+     "thumb": "ndl/852808/thumbs/019.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000019",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      499,
+      159,
+      2614,
+      2992
+     ]
+    },
+    {
+     "file": "ndl/852808/images/020.jpg",
+     "thumb": "ndl/852808/thumbs/020.jpg",
+     "frame": 20,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000020",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      510,
+      174,
+      2618,
+      2973
+     ]
+    },
+    {
+     "file": "ndl/852808/images/021.jpg",
+     "thumb": "ndl/852808/thumbs/021.jpg",
+     "frame": 21,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000021",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      518,
+      174,
+      2633,
+      2966
+     ]
+    },
+    {
+     "file": "ndl/852808/images/022.jpg",
+     "thumb": "ndl/852808/thumbs/022.jpg",
+     "frame": 22,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000022",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      459,
+      174,
+      2618,
+      3014
+     ]
+    },
+    {
+     "file": "ndl/852808/images/023.jpg",
+     "thumb": "ndl/852808/thumbs/023.jpg",
+     "frame": 23,
+     "original": "https://dl.ndl.go.jp/api/iiif/852808/R0000023",
+     "width": 3698,
+     "height": 3277,
+     "rect": [
+      466,
+      178,
+      2618,
+      3018
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 625,
+  "books": [
+   {
+    "book": "正陽門関帝廟碑 (1879 年の複製)",
+    "year": "1879",
+    "source": "https://dl.ndl.go.jp/pid/852808",
+    "holder": "国立国会図書館",
+    "count": 625,
+    "scripts": {
+     "行書": 601,
+     "楷書": 24
+    }
+   }
+  ]
+ }
+}
